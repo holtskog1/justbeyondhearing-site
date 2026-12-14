@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Just Beyond Hearing</title>
+<meta name="claude:search" content="A dark teaser page for the audio brand JBH, Just Beyond Hearing. A looping film of brushed metal knobs and a glowing display on a dark green panel fills the screen, with the year 2027, the handwritten JBH signature logo above a thin rule, and the brand name set in a light sans-serif. Coming-soon landing page, launch teaser.">
+<meta name="description" content="Just Beyond Hearing. 2027.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500&family=Inter:wght@300;400&family=Crimson+Text:wght@400&display=swap" rel="stylesheet">
+<style>
+/* Hallmark · shape: single-screen teaser (by request) · genre: atmospheric · theme: Kiln (deal 2/3, seed teaser-jbh-just-beyond-d772·6e37a60b·2026-12-14·r0) · job: none yet (teaser, by request) · draw: skipped, one screen set by the user
+ * hero: stage, the picture is the page · nav: none (by request) · footer: none (by request) · imagery: the product, the user's own looping film of the R-01 panel · signature: the panel moving in the dark · kiln: ember, no ramp
+ * axes: dark/high-contrast-serif/warm · posture: quiet · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S5 R4 V4 · weakest: P, the page has no action because the user asked for picture and words only; an email field is offered, not added */
+/* waive 44b: the user asked for the picture, 2027 and the name only, with no action on this screen */
+/* waive 26b: the teaser has no interactive element, so no :active state exists */
+/* answered 70: the success state follows a real check: the code decrypts the download details in the browser (AES-GCM), so no request is needed */
+/* waive 63: the user asked for an arrow on each side pointing at Beta Download; they are separate hairline SVGs with space around them, not glued to the text */
+/* waive F-footer: one-screen teaser by request; the full page gets nav and footer */
+:root {
+  color-scheme: dark;
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.8125rem; --text-sm: 0.875rem; --text-md: 1rem; --text-lg: 1.25rem; --text-xl: 1.5625rem; --text-2xl: 1.953rem; --text-3xl: 2.441rem;
+  --text-display-s: clamp(2.25rem, 4vw + 0.5rem, 3.75rem); --text-display: clamp(2.75rem, 5vw + 1rem, 5.25rem);
+  --text-section: clamp(2rem, 2.5vw + 1rem, 3.5rem); --text-title: clamp(1.25rem, 0.75vw + 0.875rem, 1.625rem); --text-lead: clamp(1.125rem, 0.35vw + 1rem, 1.375rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
+  --color-error: oklch(72% 0.15 27); --color-success: oklch(76% 0.13 150);
+  --container: 1440px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
+  --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
+  --color-paper: oklch(13% 0.012 40); --color-paper-2: oklch(17.5% 0.016 40); --color-paper-3: oklch(22% 0.018 40);
+  --color-ink: oklch(94% 0.02 80); --color-ink-2: oklch(84% 0.025 70); --color-muted: oklch(72% 0.03 60);
+  --color-rule: oklch(96% 0.01 80 / 0.12);
+  --color-accent: oklch(70% 0.2 45); --color-accent-ink: oklch(14% 0.02 40); --color-focus: oklch(76% 0.19 56);
+  --heat-0: oklch(12% 0.012 40); --heat-1: oklch(22% 0.07 22); --heat-2: oklch(40% 0.16 27); --heat-3: oklch(60% 0.21 36);
+  --heat-4: oklch(76% 0.19 56); --heat-5: oklch(89% 0.14 78); --heat-6: oklch(98% 0.04 95);
+  --font-display: "Bodoni Moda", "Iowan Old Style", Georgia, serif; --font-body: "Inter", "Helvetica Neue", Arial, sans-serif;
+  --radius-card: 28px; --radius-well: 16px; --radius-pill: 999px; --rule-hair: 1px;
+  --shadow-card: 0 50px 90px -30px oklch(8% 0.01 40 / 0.5);
+  --tracking-display: -0.02em; --display-weight: 500;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+html { scrollbar-color: var(--color-muted) var(--color-paper); scroll-padding-top: var(--space-3xl); }
+body { margin: 0; background: var(--color-paper); color: var(--color-ink); font-family: var(--font-body); font-size: var(--text-md); line-height: 1.55; -webkit-font-smoothing: antialiased; caret-color: var(--color-accent); }
+::selection { background: color-mix(in oklab, var(--color-accent) 35%, transparent); }
+:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.16em; }
+h1, h2, h3 { margin: 0; font-family: var(--font-display); font-weight: var(--display-weight, 700); font-synthesis: none; letter-spacing: var(--tracking-display); line-height: 1.05; overflow-wrap: break-word; min-width: 0; text-wrap: balance; }
+h1 { max-width: 20ch; font-size: var(--text-display); } h2 { max-width: 30ch; font-size: var(--text-section); } h3 { max-width: 40ch; font-size: var(--text-title); line-height: 1.2; }
+.lead { font-size: var(--text-lead); line-height: 1.45; max-width: 52ch; }
+p { margin: 0; text-wrap: pretty; }
+p:not([class]) { max-width: 65ch; }
+img, video { max-width: 100%; height: auto; display: block; }
+svg { display: block; }
+[hidden] { display: none !important; }
+button, input, select, textarea { font: inherit; }
+.container { width: 100%; max-width: var(--container); margin-inline: auto; padding-inline: var(--gutter); box-sizing: border-box; }
+.num, .figure, td.num { font-variant-numeric: tabular-nums; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+[data-slot] { position: relative; overflow: hidden; background: linear-gradient(160deg, var(--color-paper-2, var(--color-paper)), var(--color-paper-3, var(--color-paper))); }
+[data-slot] > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 1; }
+[data-slot]:has(> img) > :not(img):not([data-keep]) { display: none !important; }
+@media (max-width: 60rem) { :root { --gutter: 24px; --section-gap-s: 80px; --section-gap: 96px; --section-gap-l: 120px; } }
+@media (max-width: 40rem) { :root { --gutter: 16px; --section-gap-s: 56px; --section-gap: 72px; --section-gap-l: 96px; --gap-columns: 16px; } }
+@media (prefers-reduced-motion: reduce) { *:not(.keep-motion), *:not(.keep-motion)::before, *:not(.keep-motion)::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; } }
+/* photographs: warm sepia=50 sat=-12 con=8 exp=-6 */
+[data-slot] > img { filter: sepia(0.5) saturate(0.88) contrast(1.08) brightness(0.94); }
+
+:root { --dur-reveal: 2400ms; --mask-solid: #000; --color-line: oklch(94% 0.02 80 / 0.42); --color-scrim: oklch(8% 0.01 40 / 0.72); --font-outlier: "Crimson Text", "Iowan Old Style", Georgia, serif; --color-veil: oklch(8% 0.01 40 / 0.86); --color-field: oklch(94% 0.02 80 / 0.06); --color-error: oklch(75% 0.09 30); }
+html, body { height: 100%; }
+body { min-height: 100svh; display: grid; }
+</style>
+</head>
+<body>
+<style>
+.stage { position: relative; display: grid; align-content: start; min-height: 100svh; isolation: isolate; overflow: clip; }
+.bg { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%; background: var(--color-paper); animation: fade var(--dur-reveal) var(--ease-out) both; }
+.stage::before { content: ""; position: absolute; z-index: -1; pointer-events: none; }
+.stage::before { inset: 0 0 auto auto; width: min(70vw, 900px); height: 75svh; background: radial-gradient(ellipse at 100% 0%, var(--color-scrim) 0%, transparent 70%); }
+.top, .bottom { width: 100%; max-width: var(--container); margin-inline: auto; padding-inline: var(--gutter); }
+.top { display: flex; justify-content: flex-end; padding-block: var(--space-2xl) 0; }
+.year { justify-self: stretch; font-family: var(--font-display); font-weight: var(--display-weight); font-size: 42cqi; line-height: 0.8; letter-spacing: -0.02em; font-variant-numeric: lining-nums; color: var(--color-ink); max-width: none; margin: var(--space-lg) 0 0; white-space: nowrap; }
+.lockup { display: grid; justify-items: end; container-type: inline-size; width: clamp(170px, 16vw, 260px); animation: rise var(--dur-reveal) var(--ease-out) 1000ms both; }
+.logo { width: 100%; max-width: none; margin: 0; line-height: 0; }
+.logo svg { width: 100%; height: auto; fill: var(--color-ink); }
+.rule { width: 100%; height: 0; margin: var(--space-md) 0 var(--space-sm); border: 0; border-top: var(--rule-hair) solid var(--color-line); }
+.name { justify-self: stretch; text-align: center; font-family: var(--font-outlier); font-weight: 400; font-size: clamp(1.05rem, 0.95rem + 0.4vw, 1.3rem); line-height: 1.3; letter-spacing: 0.03em; color: var(--color-ink); max-width: none; white-space: nowrap; margin: 0; }
+.beta-row { justify-self: center; display: flex; align-items: center; gap: var(--space-sm); margin-top: var(--space-md); }
+.arrow { flex: none; width: 28px; height: 10px; fill: none; stroke: var(--color-ink-2); stroke-width: 1; stroke-linecap: round; stroke-linejoin: round; }
+.ver { justify-self: center; margin: var(--space-xs) 0 0; font-family: var(--font-body); font-weight: 300; font-size: 0.8rem; font-variant-numeric: tabular-nums; color: var(--color-ink-2); max-width: none; }
+.beta { white-space: nowrap; padding: var(--space-2xs) 0; background: none; border: 0; border-bottom: var(--rule-hair) solid var(--color-line); color: var(--color-ink); font-family: var(--font-body); font-weight: 300; font-size: 0.95rem; letter-spacing: 0.04em; cursor: pointer; transition: border-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out); }
+.beta:hover { border-bottom-color: var(--color-ink); }
+.beta:active { color: var(--color-ink-2); }
+.beta:focus-visible, .gate button:focus-visible, .gate input:focus-visible, .gate a:focus-visible { outline: var(--rule-hair) solid var(--color-ink); outline-offset: 4px; transition: none; }
+.gate { width: min(92vw, 380px); padding: var(--space-xl); border: var(--rule-hair) solid var(--color-line); border-radius: 0; background: var(--color-paper); color: var(--color-ink); font-family: var(--font-body); font-weight: 300; }
+.gate::backdrop { background: var(--color-veil); }
+.gate form, .gate .ok { display: grid; gap: var(--space-md); }
+.gate h2 { margin: 0; font-family: var(--font-outlier); font-weight: 400; font-size: 1.5rem; line-height: 1.2; color: var(--color-ink); text-align: center; }
+.gate p { margin: 0; color: var(--color-ink-2); font-size: 0.95rem; text-align: center; max-width: none; }
+.gate label { font-size: 0.9rem; color: var(--color-ink-2); }
+.gate input { width: 100%; padding: var(--space-sm) var(--space-sm); background: var(--color-field); border: 0; border-bottom: var(--rule-hair) solid var(--color-line); color: var(--color-ink); font: inherit; font-size: 1rem; letter-spacing: 0.12em; text-align: center; }
+.gate input:hover { border-bottom-color: var(--color-ink-2); }
+.gate .row { display: flex; justify-content: space-between; gap: var(--space-md); }
+.gate button, .gate a.dl { padding: var(--space-sm) var(--space-md); background: none; border: var(--rule-hair) solid var(--color-line); color: var(--color-ink); font: inherit; font-size: 0.95rem; letter-spacing: 0.04em; text-align: center; text-decoration: none; cursor: pointer; transition: background-color var(--dur-short) var(--ease-out), border-color var(--dur-short) var(--ease-out); }
+.gate button:hover, .gate a.dl:hover { border-color: var(--color-ink); }
+.gate button:active, .gate a.dl:active { background: var(--color-field); }
+.gate button[type=submit] { border-color: var(--color-ink-2); }
+.gate button:disabled { background: var(--color-field); color: var(--color-ink-2); border-color: var(--color-line); cursor: progress; }
+.gate .err { min-height: 1.4em; color: var(--color-error); font-size: 0.9rem; }
+.gate .ok[hidden], .gate form[hidden] { display: none; }
+@keyframes rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+@keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+@media (max-width: 40rem) {
+  .bg { object-position: 42% 50%; }
+  .top { padding-block-start: var(--space-xl); }
+  .top { justify-content: center; }
+  .stage::before { inset: 0 0 auto 0; width: 100%; height: 72svh; background: radial-gradient(ellipse 100% 100% at 50% 0%, var(--color-veil) 0%, var(--color-scrim) 55%, transparent 100%); }
+  .ver { color: var(--color-ink); }
+  .lockup { width: 190px; justify-items: center; }
+  .beta-row { gap: var(--space-2xs); }
+  .arrow { width: 18px; }
+  .beta { font-size: 0.875rem; letter-spacing: 0.02em; }
+}
+</style>
+<main class="stage">
+  <video class="bg" autoplay muted loop playsinline preload="auto" poster="bg-poster.jpg" aria-hidden="true">
+    <source src="bg-720.mp4" type="video/mp4" media="(max-width: 800px)">
+    <source src="bg-1080.mp4" type="video/mp4">
+  </video>
+  <header class="top">
+    <div class="lockup">
+      <h1 class="logo"><svg viewBox="0 0 1848 532" role="img" aria-label="JBH"><path d="M1841.4 249.0 1839.8 245.8 1836.7 243.5 1814.7 237.4 1790.7 233.2 1762.7 230.1 1753.0 230.0 1715.7 227.0 1696.0 227.0 1688.3 226.0 1649.0 226.0 1640.0 224.7 1625.0 224.7 1617.0 225.7 1560.0 225.7 1552.0 226.7 1532.3 226.3 1523.0 227.7 1506.3 227.5 1499.0 228.7 1487.0 228.3 1485.5 227.7 1485.2 226.3 1486.3 224.0 1519.4 178.0 1550.9 135.7 1585.9 90.3 1609.8 63.0 1615.3 55.7 1622.3 49.7 1638.3 33.3 1645.7 27.6 1653.3 23.5 1655.3 21.6 1656.5 18.0 1655.0 14.0 1651.7 11.5 1646.3 10.3 1639.0 10.9 1631.0 14.6 1611.3 28.8 1600.7 38.3 1578.1 61.0 1557.9 82.8 1523.9 123.7 1501.9 152.0 1473.2 191.7 1465.5 201.3 1461.7 207.7 1453.1 219.0 1450.2 225.7 1447.7 228.5 1444.3 230.1 1439.7 231.1 1431.3 231.5 1425.0 232.6 1419.3 232.5 1413.0 233.6 1405.3 233.5 1399.0 234.6 1392.3 234.5 1374.0 236.6 1355.3 237.5 1308.3 242.6 1303.8 242.0 1303.1 240.0 1381.2 126.3 1420.0 77.4 1440.0 57.6 1455.5 45.3 1456.5 41.3 1454.5 37.5 1450.7 35.5 1445.3 35.7 1435.0 38.6 1427.0 42.7 1420.3 47.1 1404.7 60.3 1379.2 88.0 1353.5 120.0 1329.4 152.7 1274.0 231.7 1268.7 241.9 1264.3 245.8 1261.3 247.3 1206.0 255.4 1195.3 256.2 1191.4 254.6 1185.0 249.0 1179.7 245.6 1158.3 235.9 1133.0 228.2 1102.3 223.8 1100.9 223.1 1101.0 222.2 1132.3 210.5 1142.7 206.0 1162.7 195.6 1175.3 186.9 1183.6 179.7 1186.5 176.7 1190.3 170.3 1192.6 163.7 1193.2 155.3 1191.6 145.3 1186.9 137.3 1182.2 131.7 1178.0 128.3 1168.0 123.5 1158.0 120.5 1148.0 118.2 1130.7 116.0 1088.7 116.0 1066.3 118.1 1043.0 121.3 1013.7 126.6 960.0 139.7 936.7 147.7 907.0 161.6 889.0 174.0 878.7 185.3 876.4 190.7 876.9 193.3 878.7 195.8 882.3 197.5 886.3 196.7 898.0 189.2 925.0 174.9 962.3 159.8 1001.0 148.5 1023.7 143.3 1047.7 139.3 1071.3 136.1 1092.3 134.1 1123.3 134.1 1129.7 135.8 1141.3 137.5 1152.0 141.0 1158.6 145.7 1160.5 148.3 1161.0 151.0 1160.6 154.3 1158.7 158.0 1150.0 167.2 1139.3 174.7 1110.0 189.0 1078.7 200.4 1056.0 207.3 1020.0 216.9 1009.8 218.8 1010.7 216.3 1031.9 195.0 1038.3 186.7 1047.7 178.3 1064.7 161.0 1068.1 156.7 1069.4 153.7 1069.5 150.3 1068.5 147.7 1066.3 145.5 1063.0 144.2 1059.3 144.1 1052.0 146.7 1034.3 159.8 1016.7 175.4 1011.3 181.6 1002.0 189.1 988.0 202.0 977.0 213.0 971.6 219.5 957.0 232.0 940.7 249.3 932.3 256.7 905.3 283.7 900.3 289.6 894.0 295.0 886.6 304.0 869.5 322.4 867.0 323.7 846.3 329.7 809.0 342.1 777.7 354.6 762.7 361.6 744.0 372.6 737.3 377.8 725.9 391.3 723.9 395.0 722.5 399.3 722.5 409.3 725.4 417.0 731.0 423.3 737.3 427.7 749.0 433.0 762.3 436.4 770.7 437.6 779.7 437.8 786.0 439.8 797.0 438.7 806.0 440.0 827.7 440.0 834.3 439.1 844.3 438.9 914.7 430.7 953.0 423.4 1004.7 411.5 1028.7 405.0 1054.3 397.0 1088.0 384.9 1112.7 374.7 1144.3 358.9 1172.3 340.9 1189.7 326.1 1200.9 312.3 1205.8 302.0 1207.3 291.7 1207.0 281.3 1208.2 278.9 1210.7 278.0 1241.7 273.8 1244.7 274.1 1245.0 276.3 1191.0 360.3 1161.4 401.7 1136.5 431.3 1135.4 434.7 1136.5 438.6 1139.3 440.9 1143.3 441.4 1146.7 439.6 1159.3 428.8 1167.2 420.6 1177.3 412.1 1190.6 398.0 1207.0 379.0 1230.4 348.3 1245.0 327.7 1276.6 280.0 1279.8 273.4 1282.3 271.0 1286.0 269.6 1301.3 267.4 1321.7 265.3 1328.3 265.2 1341.3 263.3 1370.3 261.2 1375.7 260.0 1381.0 260.3 1387.7 259.2 1395.3 259.2 1400.7 258.0 1409.3 258.2 1415.3 257.0 1424.5 257.3 1425.3 258.2 1424.9 259.7 1411.1 281.0 1392.7 311.7 1368.6 355.7 1355.7 382.7 1344.2 412.3 1339.1 429.0 1336.2 440.7 1333.8 455.3 1334.5 478.3 1336.9 488.0 1343.3 500.0 1349.7 507.0 1352.3 508.3 1355.0 508.4 1358.8 506.2 1360.5 502.0 1359.8 499.0 1356.3 493.3 1354.3 486.7 1354.2 466.7 1359.0 449.3 1366.2 428.0 1380.1 397.3 1407.3 346.3 1418.4 328.0 1426.0 314.0 1455.9 266.7 1459.8 259.0 1463.3 255.8 1466.0 254.8 1473.0 254.4 1479.3 253.2 1492.0 253.4 1500.0 251.5 1510.3 252.2 1518.3 250.3 1534.7 251.7 1540.3 251.1 1546.7 249.4 1559.3 250.1 1568.0 248.3 1621.3 248.3 1629.3 247.3 1641.3 247.2 1648.3 246.0 1683.3 246.0 1691.0 247.0 1716.7 247.0 1724.0 248.0 1740.3 247.0 1787.3 251.0 1794.3 250.6 1823.0 254.4 1834.0 256.7 1837.0 256.2 1839.5 254.5 1841.2 252.0ZM1172.7 285.7 1172.0 290.0 1169.4 296.3 1165.2 303.0 1157.4 312.9 1149.3 320.7 1125.0 338.9 1100.3 353.1 1076.7 364.2 1041.7 377.8 1006.3 389.3 963.0 400.4 905.0 412.3 868.3 417.9 839.3 420.9 829.7 421.1 823.0 422.0 805.7 422.0 796.0 423.3 786.3 422.0 775.7 422.2 759.3 419.6 748.3 416.8 742.0 413.4 738.9 409.0 738.8 405.0 741.0 401.0 751.3 391.8 762.3 385.2 781.3 376.2 807.7 366.0 852.3 351.7 890.3 340.7 961.3 322.9 1037.7 306.6 1090.3 296.7 1148.3 286.7 1169.7 283.8 1171.5 284.1ZM1155.0 261.0 1154.7 262.0 1153.0 262.7 1086.0 274.0 1014.3 287.9 958.0 300.2 911.3 311.8 908.6 311.5 910.0 309.2 940.0 282.9 975.3 249.7 978.7 247.2 982.3 245.8 992.3 243.9 998.7 244.2 1011.7 242.3 1021.0 242.6 1031.3 241.7 1055.7 242.0 1072.7 241.1 1103.3 244.8 1127.3 249.8 1148.0 256.5 1153.7 259.5ZM993.7 20.3 990.2 15.0 986.0 11.5 980.3 8.9 974.7 7.8 960.7 8.2 952.0 10.1 945.0 10.6 938.3 12.4 932.3 12.9 926.7 14.6 873.7 25.6 816.7 38.5 736.3 58.6 641.3 84.4 604.3 95.7 567.0 108.5 535.7 121.0 511.0 132.5 484.0 147.8 472.0 156.2 457.1 169.0 447.3 183.0 445.3 187.7 443.9 193.3 443.8 197.7 445.0 202.0 448.4 208.7 451.7 212.6 456.3 216.2 462.7 218.9 470.3 220.6 473.7 220.3 476.0 219.0 477.7 217.0 478.5 214.7 478.2 212.0 475.6 208.6 467.8 203.3 466.4 201.0 466.2 198.7 469.2 193.0 479.7 182.6 490.3 174.3 502.0 166.6 525.3 153.0 550.7 140.7 583.0 127.2 631.3 111.0 712.3 86.7 804.7 61.5 856.7 48.5 904.0 38.3 927.3 35.1 951.7 35.7 954.8 37.0 956.2 39.3 955.8 43.0 950.0 52.7 928.8 79.3 906.9 103.3 857.0 155.3 785.7 226.7 777.3 234.0 771.2 241.7 759.3 250.0 748.3 251.9 645.3 260.1 592.3 265.1 501.3 275.1 411.7 287.3 332.0 300.3 267.0 312.2 205.7 325.5 168.3 334.6 146.0 340.7 98.7 355.6 64.0 370.4 43.3 382.3 26.1 395.8 17.7 406.3 14.0 412.3 11.2 418.3 8.0 429.0 7.9 441.3 9.9 450.3 14.9 463.7 17.5 468.0 22.3 473.7 39.3 488.2 57.3 497.7 69.3 502.4 87.7 508.1 119.3 515.0 143.3 519.0 173.7 522.2 184.7 522.4 190.7 523.6 207.3 523.4 216.7 525.5 227.7 524.3 238.3 524.3 245.7 525.4 257.7 525.7 263.3 525.1 269.3 523.5 279.0 524.6 287.3 523.4 294.0 523.4 324.3 520.3 365.3 513.6 408.7 504.1 449.0 492.4 506.0 469.7 540.0 452.8 569.3 436.7 600.3 417.4 626.0 400.0 660.0 374.8 697.7 344.4 740.0 308.3 759.0 291.3 772.4 277.8 783.7 268.9 793.3 266.6 800.0 266.8 815.3 264.3 822.0 264.8 827.0 263.7 833.3 263.8 838.3 262.5 844.3 262.9 850.0 261.7 855.3 261.9 861.0 260.7 870.8 260.2 870.8 262.0 861.8 274.3 857.6 282.7 857.6 285.3 858.9 288.0 861.7 290.0 864.7 290.5 868.7 288.7 899.0 265.6 921.6 251.7 924.5 247.3 924.4 242.0 923.0 239.4 921.0 237.6 915.3 236.0 894.3 237.5 880.3 239.9 815.0 245.9 811.0 245.9 809.6 244.8 811.7 241.7 877.0 176.3 883.3 170.9 888.1 165.5 895.3 159.3 908.3 146.3 943.2 109.3 978.4 70.0 988.0 55.7 995.6 38.7 996.6 30.0ZM735.7 272.0 734.7 274.0 679.0 322.0 641.7 352.1 592.3 388.3 577.3 398.5 547.3 417.2 524.0 430.1 500.0 442.1 446.7 464.4 415.0 475.0 389.0 482.1 358.0 489.0 336.7 492.9 305.3 497.2 284.3 499.4 275.3 499.5 269.0 500.6 247.3 500.3 239.0 501.6 228.0 501.7 218.3 500.3 198.0 500.7 166.7 498.6 135.0 494.4 107.7 489.1 79.3 481.1 65.0 474.8 52.0 465.8 47.2 460.0 43.0 451.0 43.5 437.3 46.2 430.0 50.4 423.0 56.8 415.3 67.7 405.3 82.7 394.8 100.7 384.9 114.3 378.6 146.7 365.5 166.3 358.7 214.7 344.5 262.3 333.3 320.7 321.3 384.7 310.3 442.7 301.3 506.3 293.1 591.0 284.2 597.3 283.1 734.0 271.3Z" fill-rule="evenodd"/></svg></h1>
+      <hr class="rule">
+      <p class="name">Just Beyond Hearing</p>
+      <p class="year">2027</p>
+      <div class="beta-row">
+        <svg class="arrow" viewBox="0 0 28 10" aria-hidden="true" focusable="false"><path d="M0 5H27M22 1L27 5L22 9"/></svg>
+        <button class="beta" type="button" aria-haspopup="dialog">Beta Download</button>
+        <svg class="arrow" viewBox="0 0 28 10" aria-hidden="true" focusable="false"><path d="M28 5H1M6 1L1 5L6 9"/></svg>
+      </div>
+      <p class="ver">V.01.26</p>
+    </div>
+  </header>
+</main>
+<dialog class="gate" aria-labelledby="gate-title">
+  <form method="dialog" novalidate>
+    <h2 id="gate-title">Beta Download</h2>
+    <p>Enter your beta code to download JBH&#8209;R&#8209;01.</p>
+    <label for="code">Beta code</label>
+    <input id="code" name="code" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" required>
+    <p class="err" role="alert" aria-live="polite"></p>
+    <div class="row">
+      <button type="button" value="cancel" class="close">Cancel</button>
+      <button type="submit">Continue</button>
+    </div>
+  </form>
+  <div class="ok" hidden>
+    <h2>Welcome to the beta</h2>
+    <p class="ok-text"></p>
+    <div class="links"></div>
+    <button type="button" class="close">Close</button>
+  </div>
+</dialog>
+<script>
+{
+  const v = document.querySelector('.bg');
+  const rm = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const apply = () => { if (rm.matches) { v.pause(); v.removeAttribute('autoplay'); } else { v.play().catch(() => {}); } };
+  apply();
+  rm.addEventListener('change', apply);
+  const gate = document.querySelector('.gate');
+  const form = gate.querySelector('form');
+  const input = gate.querySelector('#code');
+  const err = gate.querySelector('.err');
+  const ok = gate.querySelector('.ok');
+  const unlockBtn = form.querySelector('[type=submit]');
+  const LOCK = {"s": "6lFaoPsvgI64Ljgg3gLFAQ==", "i": "rSvscnIyZUdnnwUH", "c": "27zUiniS/VVAxfB9f3IFyzNy6nwe6VfxoGXQOgAriIxe/2ejnqKUeVpP+vR2fCqdt7BYQOTZ1iYGSuElzPD4lkwNr53Cu7RdtTeUELjDpBUG7n0Khf4=", "n": 210000};
+  const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+  const open = () => { form.hidden = false; ok.hidden = true; err.textContent = ''; input.value = ''; gate.showModal(); input.focus(); };
+  document.querySelector('.beta').addEventListener('click', open);
+  gate.querySelectorAll('.close').forEach(b => b.addEventListener('click', () => gate.close()));
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    const code = input.value.trim().toUpperCase();
+    if (!code) { err.textContent = 'Please enter your code.'; return; }
+    unlockBtn.disabled = true; err.textContent = '';
+    try {
+      const base = await crypto.subtle.importKey('raw', new TextEncoder().encode(code), 'PBKDF2', false, ['deriveKey']);
+      const key = await crypto.subtle.deriveKey({ name: 'PBKDF2', salt: b64(LOCK.s), iterations: LOCK.n, hash: 'SHA-256' }, base, { name: 'AES-GCM', length: 256 }, false, ['decrypt']);
+      const plain = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: b64(LOCK.i) }, key, b64(LOCK.c));
+      const data = JSON.parse(new TextDecoder().decode(plain));
+      const links = ok.querySelector('.links');
+      links.replaceChildren();
+      const ready = data.files.filter(f => f.url);
+      for (const f of ready) {
+        const a = document.createElement('a');
+        a.className = 'dl'; a.href = f.url; a.rel = 'noopener';
+        a.textContent = `Download for ${f.label} · ${f.size}`;
+        links.append(a);
+      }
+      ok.querySelector('.ok-text').textContent = ready.length ? 'Thank you for testing JBH-R-01.' : 'Your code is correct. The download opens here when the site goes live.';
+      form.hidden = true; ok.hidden = false;
+      (ok.querySelector('a.dl') || ok.querySelector('.close')).focus();
+    } catch (_) {
+      err.textContent = 'That code is not valid. Please try again.';
+      input.select();
+    } finally {
+      unlockBtn.disabled = false;
+    }
+  });
+  const year = document.querySelector('.year');
+  const box = document.querySelector('.lockup');
+  const ctx = document.createElement('canvas').getContext('2d');
+  const fit = () => {
+    year.style.fontSize = '';
+    year.style.textIndent = '';
+    const cs = getComputedStyle(year);
+    const fs = parseFloat(cs.fontSize);
+    ctx.font = `${cs.fontWeight} ${fs}px ${cs.fontFamily}`;
+    if ('letterSpacing' in ctx) ctx.letterSpacing = cs.letterSpacing;
+    const m = ctx.measureText(year.textContent);
+    const ink = m.actualBoundingBoxLeft + m.actualBoundingBoxRight;
+    if (!ink) return;
+    const k = box.clientWidth / ink;
+    year.style.fontSize = `${fs * k}px`;
+    year.style.textIndent = `${m.actualBoundingBoxLeft * k}px`;
+  };
+  const yearFit = new ResizeObserver(fit);
+  yearFit.observe(box);
+  document.fonts.ready.then(fit);
+}
+</script>
+</body>
+</html>
