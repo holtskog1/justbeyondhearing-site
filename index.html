@@ -180,7 +180,7 @@ body { min-height: 100svh; display: grid; }
   const err = gate.querySelector('.err');
   const ok = gate.querySelector('.ok');
   const unlockBtn = form.querySelector('[type=submit]');
-  const LOCK = {"s": "6lFaoPsvgI64Ljgg3gLFAQ==", "i": "rSvscnIyZUdnnwUH", "c": "27zUiniS/VVAxfB9f3IFyzNy6nwe6VfxoGXQOgAriIxe/2ejnqKUeVpP+vR2fCqdt7BYQOTZ1iYGSuElzPD4lkwNr53Cu7RdtTeUELjDpBUG7n0Khf4=", "n": 210000};
+  const LOCK = {"s": "QDefU+adSdWKTfAr7X6cIA==", "i": "xExNkrLEwpjM39vi", "c": "XkhjLWcvdWl8Bu0nDqeCTAsgnIMUV0Wmgv1GrvLR33YB7cuIaoH7uyQLdFxMQ5wUQWqGgJ9k260UlzgNQutjPXz+ftZzuttorJ/Z1eGYYpSlpFj0n8B5U3HxA0tqtnrXkgtGJVrFv1nECf/ShJ2aim6zyU8+tfoa5LeGieD4C6K+1capDgigKvnzjVKU/zLQX6MLmwOH+gxNGf+9kRAiTjywTpkqredde9CiVo8MonbfmtD0JxBZsDjBhk9Zt8GZmd8lP+Y=", "n": 210000};
   const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
   const open = () => { form.hidden = false; ok.hidden = true; err.textContent = ''; input.value = ''; gate.showModal(); input.focus(); };
   document.querySelector('.beta').addEventListener('click', open);
