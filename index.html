@@ -147,7 +147,7 @@ body { min-height: 100svh; display: grid; }
         <button class="beta" type="button" aria-haspopup="dialog">Beta Download</button>
         <svg class="arrow" viewBox="0 0 28 10" aria-hidden="true" focusable="false"><path d="M28 5H1M6 1L1 5L6 9"/></svg>
       </div>
-      <p class="ver"><span>JBH</span><span class="vbar" aria-hidden="true"></span><span>R-01</span><span class="vnum">V.01.26</span></p>
+      <p class="ver"><span>JBH</span><span class="vbar" aria-hidden="true"></span><span>R-01</span><span class="vnum">V.01.27</span></p>
     </div>
   </header>
 </main>
@@ -183,7 +183,7 @@ body { min-height: 100svh; display: grid; }
   const err = gate.querySelector('.err');
   const ok = gate.querySelector('.ok');
   const unlockBtn = form.querySelector('[type=submit]');
-  const LOCK = {"s": "pE0PhANRRV70SsKfPJdQaQ==", "c": "nn/Iil7iW1EoBDVXhZI1kmBNZW80cpWsl/06uni6ZypQicEjeb0iV1W5fD0o2zNe1m/BuiYNxdQ1PQhOwsNEEpIvbfhT8ClELNgIFmQKL+JiEIyPAeazjH5KVTy9mJXTBRu9dxJRTn6JCsBbB8tGLNquRFb4b1t7N1TMTViAp8pWxvI1GdiF3OtMoeketA5nqwuLp0oo6Wjq0K5eo5N0da2XQI1WJNbWKoUGMiqnva7qT/dFk9GxWntgyw==", "m": "Ek9hWGpgTZTPSpjdikXzeQ==", "n": 60000};
+  const LOCK = {"s": "enF1T4yguXBKXVABozmErA==", "c": "wOdUwn2eMaOkFJhde4JIkbHIos9pi2m0/UgM/pNW5BNIrX5GibEcJlwcWRGnxR6tsPzKQzFKCnQMrqQosqlqQhgV0wwLyZAeUTqj/kiiBKvpD3EYheX/qsVju0pszmofj7GO41+AREW5ZopeLYS5cakbuZ33znR8Gyoe7CIatzyN8l3LwMHpqG3oEL5KfqsghONIQUKRs6Z/gw85MMs4mIAPp2Gb32SmbJWVsdSCJvqg99Njj9Tv1FHnmA==", "m": "mTyK0G3PSaJCghcR0M8XvQ==", "n": 60000};
   const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
   const K = new Uint32Array([0x428a2f98,0x71374491,0xb5c0fbcf,0xe9b5dba5,0x3956c25b,0x59f111f1,0x923f82a4,0xab1c5ed5,0xd807aa98,0x12835b01,0x243185be,0x550c7dc3,0x72be5d74,0x80deb1fe,0x9bdc06a7,0xc19bf174,0xe49b69c1,0xefbe4786,0x0fc19dc6,0x240ca1cc,0x2de92c6f,0x4a7484aa,0x5cb0a9dc,0x76f988da,0x983e5152,0xa831c66d,0xb00327c8,0xbf597fc7,0xc6e00bf3,0xd5a79147,0x06ca6351,0x14292967,0x27b70a85,0x2e1b2138,0x4d2c6dfc,0x53380d13,0x650a7354,0x766a0abb,0x81c2c92e,0x92722c85,0xa2bfe8a1,0xa81a664b,0xc24b8b70,0xc76c51a3,0xd192e819,0xd6990624,0xf40e3585,0x106aa070,0x19a4c116,0x1e376c08,0x2748774c,0x34b0bcb5,0x391c0cb3,0x4ed8aa4a,0x5b9cca4f,0x682e6ff3,0x748f82ee,0x78a5636f,0x84c87814,0x8cc70208,0x90befffa,0xa4506ceb,0xbef9a3f7,0xc67178f2]);
   const sha256 = msg => {
